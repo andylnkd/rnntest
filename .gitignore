@@ -1,0 +1,12 @@
+# Ignore output files
+*.txt
+*.pth
+*.log
+*.csv
+*.png
+*.json
+
+# Ignore other common files
+*.pyc
+__pycache__/
+.env
